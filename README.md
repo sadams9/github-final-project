@@ -1,6 +1,6 @@
 # github-final-project
 
-A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
+A calculator that uses principal, annual rate of interest, and time period in years to find the interest.
 
 Input:
    p, principal amount
